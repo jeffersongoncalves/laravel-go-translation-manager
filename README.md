@@ -2,6 +2,10 @@
 
 # Laravel Go Translation Manager
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-translation-manager?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-translation-manager/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-translation-manager/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-translation-manager/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-translation-manager?style=flat-square)](LICENSE.md)
+
 Database translation overrides on top of JSON lang files for [Laravel for Go](https://go.laravel.com).
 
 Laravel for Go has no translator to hook into, so this package is the translator:
