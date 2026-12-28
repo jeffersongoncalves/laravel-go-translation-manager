@@ -80,7 +80,7 @@ func WithConfig(cfg Config) *Manager {
 }
 
 func (m *Manager) build(env interface {
-	String(name, fallback string) string
+	String(name string, fallback ...string) string
 	List(name string) []string
 }) Config {
 	cfg := DefaultConfig()
